@@ -1,0 +1,6 @@
+what topics i feel i haven't mastered and what ill do...
+
+i feel like i need to get more comfortable with arrays and also need to get more comfortable with functions.
+id also say i need to remember the standard calling convention as i forget the exact order and ones to use. 
+to fix this , this week i will go over and read the textbook as well as notes so i can get comfortable with 
+these topics.
